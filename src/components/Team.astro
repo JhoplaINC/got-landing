@@ -1,0 +1,41 @@
+---
+import { team } from '@/utils/team';
+---
+
+<section id="team" class="py-20 pb-0 bg-gray-50">
+	<div class="container mx-auto px-6">
+		<div class="text-center mb-16">
+			<h2 class="text-4xl font-bold text-gray-800 mb-4">Nuestro Equipo</h2>
+			<p class="text-gray-600 max-w-2xl mx-auto">
+				Conoce a los profesionales que hacen posible nuestras soluciones tecnológicas
+			</p>
+		</div>
+
+		<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8">
+			{team.map((member) => (
+				<div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 group">
+					<div class="relative overflow-hidden">
+						<img
+							src={member.image}
+							alt={member.name}
+							class="w-full max-h-100 md:max-h-70 object-cover group-hover:scale-110 transition-transform duration-300"
+						/>
+						<div class="absolute inset-0 bg-[#FF6B35] opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
+					</div>
+					<div class="p-6 text-center">
+						<h3 class="text-xl font-bold text-gray-800 mb-2">{member.name}</h3>
+						<p class="text-[#FF6B35] font-medium">{member.role}</p>
+					</div>
+				</div>
+			))}
+		</div>
+
+		<div class="w-full flex items-center justify-center pt-30 pb-35">
+			<button class="bg-primary text-white text-2xl font-semibold py-4 px-8 rounded hover:bg-secondary hover:cursor-pointer transition">
+				<a href="#services" class="underline-none">
+					¿Qué ofrecemos?
+				</a>
+			</button>
+		</div>
+	</div>
+</section>

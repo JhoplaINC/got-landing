@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #E68A3C;
+    --color-secondary: #F4B062;
+}
+
+.active {
+    color: white !important;
+    background-color: var(--color-primary);
+}

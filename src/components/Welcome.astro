@@ -1,0 +1,27 @@
+<script>
+	const texts = ["Dragon Solutions", "solución", "innovación", "futuro", "éxito"];
+	let index = 0;
+	const textElement = document.getElementById("text-to-change");
+
+	function changeText() {
+		index = (index + 1) % texts.length;
+		textElement!.textContent = texts[index];
+	}
+
+	setInterval(changeText, 2000);
+</script>
+
+<section id="welcome">
+	<div class="w-full h-[93vh] bg-[url(background-main.jpg)] bg-cover bg-center flex items-center justify-center">
+		<div class="flex flex-col items-center justify-center space-y-6 bg-primary-color w-full h-full bg-black/50">
+			<p class="text-white text-6xl text-center md:text-left min-h-[180px] md:min-h-auto">Somos <br class="md:hidden" /><span class="text-primary" id="text-to-change">Dragon Solutions</span></p>
+			<!-- <p class="text-white min-w-[100px] text-center text-5xl">Somos <br /><span id="text-to-change" class="text-secondary">solución</span></p> -->
+			<p class="text-white text-2xl text-center md:text-left">Llevemos tu empresa al siguiente nivel trabajando juntos!</p>
+			<button class="bg-primary text-white py-2 px-4 rounded hover:bg-secondary hover:cursor-pointer transition">
+				<a href="#contact" class="underline-none">
+					¡Contáctanos!
+				</a>
+			</button>
+		</div>
+	</div>
+</section>
