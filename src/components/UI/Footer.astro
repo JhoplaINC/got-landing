@@ -1,46 +1,37 @@
 ---
-import { Star, Facebook, Phone, MapPin, Twitter, Linkedin, Instagram } from '@lucide/astro';
+import { Star, Phone, MapPin } from '@lucide/astro';
 ---
 
 <footer class="bg-gradient-to-br from-gray-800 to-gray-900 text-white" style={{ minHeight: '400px' }}>
     <div class="max-w-7xl mx-auto px-6 py-16">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
         <div class="md:col-span-1">
-          <h3 class="text-2xl font-bold text-orange-400 mb-4">Dragon Solutions</h3>
+          <h3 class="text-2xl font-bold text-orange-400 mb-4">GOT - Gestión Operacional de Transporte</h3>
           <p class="text-gray-300 text-sm leading-relaxed">
-            Expertos en Tecnología Empresarial, ofreciendo soluciones innovadoras para impulsar su negocio.
+            Plataforma web y móvil para planificar viajes, monitorear la operación en tiempo real y reforzar la seguridad antes de cada salida.
           </p>
         </div>
 
         <div>
-          <h4 class="text-lg font-semibold mb-4 text-orange-400">Servicios</h4>
+          <h4 class="text-lg font-semibold mb-4 text-orange-400">Capacidades</h4>
           <ul class="space-y-3 text-gray-300 text-sm">
-            <li class="hover:text-orange-400 transition-colors cursor-pointer">Soporte TI</li>
-            <li class="hover:text-orange-400 transition-colors cursor-pointer">Desarrollo</li>
-            <li class="hover:text-orange-400 transition-colors cursor-pointer">Análisis</li>
-            <li class="hover:text-orange-400 transition-colors cursor-pointer">Consultoría</li>
+            <li class="hover:text-orange-400 transition-colors cursor-pointer">Planificación de viajes</li>
+            <li class="hover:text-orange-400 transition-colors cursor-pointer">Monitoreo GPS en tiempo real</li>
+            <li class="hover:text-orange-400 transition-colors cursor-pointer">Operación con baja conectividad</li>
+            <li class="hover:text-orange-400 transition-colors cursor-pointer">Control de salida segura</li>
           </ul>
         </div>
-
-        <!-- <div> Esta sección se podría descomentar en un futuro
-          <h4 class="text-lg font-semibold mb-4 text-orange-400">Enlaces Rápidos</h4>
-          <ul class="space-y-3 text-gray-300 text-sm">
-            <li class="hover:text-orange-400 transition-colors cursor-pointer">Sobre Nosotros</li>
-            <li class="hover:text-orange-400 transition-colors cursor-pointer">Casos de Éxito</li>
-            <li class="hover:text-orange-400 transition-colors cursor-pointer">Contacto</li>
-          </ul>
-        </div> -->
 
         <div>
           <h4 class="text-lg font-semibold mb-4 text-orange-400">Contacto</h4>
           <ul class="space-y-4 text-gray-300 text-sm">
             <li class="flex items-start gap-3">
               <Star class="w-5 h-5 text-orange-400 flex-shrink-0 mt-0.5" />
-              <span>contacto@dragonsolutions.com</span>
+              <span>contacto.got@rocketicg.com</span>
             </li>
             <li class="flex items-start gap-3">
               <Phone class="w-5 h-5 text-orange-400 flex-shrink-0 mt-0.5" />
-              <span>+56 9 8306 9105</span>
+              <span>+56 9 0000 0000</span>
             </li>
             <li class="flex items-start gap-3">
               <MapPin class="w-5 h-5 text-orange-400 flex-shrink-0 mt-0.5" />
@@ -53,23 +44,8 @@ import { Star, Facebook, Phone, MapPin, Twitter, Linkedin, Instagram } from '@lu
       <div class="border-t border-gray-700 pt-8">
         <div class="flex flex-col md:flex-row justify-between items-center gap-6">
           <p class="text-gray-400 text-sm text-center md:text-left">
-            &copy; 2025 Dragon Solutions. Todos los derechos reservados.
+            &copy; 2025 - {new Date().getFullYear()} GOT - Gestión Operativa de Transporte. Todos los derechos reservados.
           </p>
-
-          <!-- <div class="flex gap-4"> Aún no contamos con redes sociales suficientes
-            <a href="#" class="w-10 h-10 rounded-full bg-gray-700 hover:bg-orange-500 flex items-center justify-center transition-all duration-300 transform hover:scale-110">
-              <Facebook class="w-5 h-5" />
-            </a>
-            <a href="#" class="w-10 h-10 rounded-full bg-gray-700 hover:bg-orange-500 flex items-center justify-center transition-all duration-300 transform hover:scale-110">
-              <Twitter class="w-5 h-5" />
-            </a>
-            <a href="#" class="w-10 h-10 rounded-full bg-gray-700 hover:bg-orange-500 flex items-center justify-center transition-all duration-300 transform hover:scale-110">
-              <Linkedin class="w-5 h-5" />
-            </a>
-            <a href="#" class="w-10 h-10 rounded-full bg-gray-700 hover:bg-orange-500 flex items-center justify-center transition-all duration-300 transform hover:scale-110">
-              <Instagram class="w-5 h-5" />
-            </a>
-          </div> -->
         </div>
       </div>
     </div>
